@@ -125,15 +125,15 @@
   }
 
   /* SECTION BASE */
-  section { padding: 5.5rem 6vw; }
+  section { padding: 4rem 6vw; }
   .section-tag { font-size: 0.73rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--rosa); margin-bottom: 0.7rem; }
   .section-title { font-family: 'Instrument Serif', serif; font-size: clamp(1.9rem, 3.8vw, 3rem); line-height: 1.15; color: var(--neutro); letter-spacing: -0.02em; margin-bottom: 0.9rem; }
-  .section-subtitle { font-size: 0.98rem; color: var(--texto-suave); line-height: 1.65; max-width: 520px; margin-bottom: 3rem; }
+  .section-subtitle { font-size: 0.98rem; color: var(--texto-suave); line-height: 1.65; max-width: 520px; margin-bottom: 2rem; }
 
   /* SERVICOS */
   .servicos-lista { border-top: 1px solid rgba(123,79,187,0.14); }
   .servico-item {
-    display: flex; gap: 1.6rem; padding: 1.7rem 0;
+    display: flex; gap: 1.6rem; padding: 1.1rem 0;
     border-bottom: 1px solid rgba(123,79,187,0.14);
     align-items: flex-start; transition: background 0.2s;
   }
@@ -362,10 +362,11 @@
   .ia-item p { font-size: 0.83rem; color: rgba(255,255,255,0.55); line-height: 1.6; }
 
   /* SOBRE */
-  #sobre { background: white; display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center; }
-  .sobre-text p { font-size: 0.97rem; color: var(--texto-suave); line-height: 1.76; margin-bottom: 1.1rem; }
+  #sobre { background: white; }
+  #sobre .sobre-text { max-width: 720px; margin: 0 auto; }
+  .sobre-text p { font-size: 0.97rem; color: var(--texto-suave); line-height: 1.6; margin-bottom: 0.5rem; }
   .sobre-text p strong { color: var(--neutro); }
-  .sobre-skills { margin-top: 1.8rem; padding-top: 1.4rem; border-top: 1px solid rgba(123,79,187,0.14); font-size: 0.86rem; color: var(--texto-suave); line-height: 1.9; }
+  .sobre-skills { margin-top: 1rem; padding-top: 0.9rem; border-top: 1px solid rgba(123,79,187,0.14); font-size: 0.86rem; color: var(--texto-suave); line-height: 1.9; }
   .sobre-visual { background: rgba(123,79,187,0.05); border-radius: 22px; padding: 2.2rem; border: 1px solid rgba(123,79,187,0.11); }
   .sobre-card-title { font-family: 'Instrument Serif', serif; font-size: 1.25rem; color: var(--neutro); margin-bottom: 1.4rem; }
   .linha-do-tempo { list-style: none; counter-reset: lt; }
@@ -373,6 +374,9 @@
   .lt-num { font-family: 'Instrument Serif', serif; font-size: 1.15rem; color: var(--roxo); flex-shrink: 0; width: 1.6rem; line-height: 1.3; }
   .lt-text strong { display: block; color: var(--neutro); font-weight: 600; margin-bottom: 0.15rem; }
   .lt-text span { color: var(--texto-suave); line-height: 1.5; }
+
+  .portfolio-drive { text-align: center; margin-top: 2rem; font-size: 0.95rem; color: var(--texto-suave); }
+  .portfolio-drive a { color: var(--roxo); font-weight: 600; }
 
   /* CONTATO */
   #contato { background: var(--base); text-align: center; padding: 7rem 6vw; }
@@ -396,7 +400,6 @@
 
   /* RESPONSIVE */
   @media (max-width: 900px) {
-    #sobre { grid-template-columns: 1fr; gap: 2.5rem; }
     .ia-inner { grid-template-columns: 1fr; gap: 2.5rem; }
   }
   @media (max-width: 768px) {
@@ -527,12 +530,12 @@
   <div class="hero-content">
     <span class="hero-portifolio-tag">Portfólio</span>
     <div class="hero-tag">Gestão de Marketing Digital</div>
-    <h1>Marketing que <em>pensa</em><br>antes de postar.</h1>
+    <h1>Conteúdo <em>criativo</em><br>pro seu negócio.</h1>
     <p class="hero-desc">
-      Sou a Madu. Penso a estratégia, seguro a câmera, edito o vídeo e cuido do anúncio. Cada publicação tem um motivo pra existir.
+      Oi, eu sou a Madu! Trabalho com redes sociais aqui em Londrina: crio o conteúdo, gravo, edito e também cuido dos anúncios.
     </p>
-    <a href="https://wa.me/message/5KPVP56WCB5ZC1" class="hero-cta" target="_blank">
-      Falar pelo WhatsApp &rarr;
+    <a href="https://wa.me/5543988711344?text=Oi%2C%20Madu!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar." class="hero-cta" target="_blank">
+      Chamar no WhatsApp &rarr;
     </a>
     <!-- PROVA SOCIAL: atualize os números abaixo sempre que quiser -->
     <div class="hero-stats">
@@ -541,8 +544,8 @@
         <span class="hero-stat-label">empresas atendidas</span>
       </div>
       <div>
-        <span class="hero-stat-num">37 mil+</span>
-        <span class="hero-stat-label">contas alcançadas<br>com R$131,76 investidos</span>
+        <span class="hero-stat-num">78,8 mil</span>
+        <span class="hero-stat-label">visualizações em 30 dias<br>(Agrocarnes)</span>
       </div>
       <div>
         <span class="hero-stat-num">+352,8%</span>
@@ -562,49 +565,56 @@
 
 <section id="servicos">
   <p class="section-tag">O que eu faço</p>
-  <h2 class="section-title">Um serviço completo,<br>do planejamento ao relatório.</h2>
-  <p class="section-subtitle">Da análise do perfil ao criativo finalizado, tudo parte de um planejamento que faz sentido para o negócio.</p>
+  <h2 class="section-title">Como eu posso<br>te ajudar.</h2>
+  <p class="section-subtitle">É nessa ordem que o trabalho acontece.</p>
   <div class="servicos-lista">
     <div class="servico-item">
       <span class="servico-num">01</span>
       <div>
-        <h3>Gestão de perfil</h3>
-        <p>Analiso e reestruturo o Instagram inteiro: bio, destaques, frequência de postagem e posicionamento, com acompanhamento mensal.</p>
+        <h3>Briefing</h3>
+        <p>Uma conversa pra entender o negócio, o que você vende, quem compra e onde você quer chegar.</p>
       </div>
     </div>
     <div class="servico-item">
       <span class="servico-num">02</span>
       <div>
         <h3>Planejamento estratégico</h3>
-        <p>Antes de gravar qualquer coisa, faço o diagnóstico do negócio e defino o público certo. Isso já vem incluído no pacote de gestão.</p>
+        <p>Com o briefing em mãos, defino o público, o posicionamento e o que vamos postar.</p>
       </div>
     </div>
     <div class="servico-item">
       <span class="servico-num">03</span>
       <div>
-        <h3>Tráfego pago</h3>
-        <p>Rodo as campanhas no Meta Ads com criativo próprio e segmentação, e acompanho o resultado até fechar o relatório.</p>
+        <h3>Reestruturação de perfil</h3>
+        <p>Organizo o Instagram inteiro: bio, destaques, frequência e posicionamento.</p>
       </div>
     </div>
     <div class="servico-item">
       <span class="servico-num">04</span>
       <div>
-        <h3>Criativo e produção</h3>
-        <p>Escrevo o roteiro, vou até o local do cliente gravar e fotografar, e edito tudo: Reels, carrossel, stories e criativo pra anúncio.</p>
+        <h3>Cronograma e roteiros</h3>
+        <p>A cada quinze dias monto o planejamento e te mando os roteiros, e nada vai pro ar sem o seu ok.</p>
       </div>
     </div>
     <div class="servico-item">
       <span class="servico-num">05</span>
       <div>
-        <h3>Cronograma e roteiros</h3>
-        <p>Monto o planejamento quinzenal e mando os roteiros pro cliente aprovar antes de qualquer publicação ir ao ar.</p>
+        <h3>Criativo e produção</h3>
+        <p>Escrevo o roteiro, vou até aí gravar e fotografar e depois edito tudo: Reels, carrossel, stories e anúncio.</p>
       </div>
     </div>
     <div class="servico-item">
       <span class="servico-num">06</span>
       <div>
+        <h3>Tráfego pago</h3>
+        <p>Faço o criativo, escolho o público, coloco a campanha no Meta Ads pra rodar e fico de olho no resultado.</p>
+      </div>
+    </div>
+    <div class="servico-item">
+      <span class="servico-num">07</span>
+      <div>
         <h3>Análise e relatórios</h3>
-        <p>Todo mês eu fecho um relatório com as métricas, o comparativo de antes e depois e o que vamos ajustar no próximo mês.</p>
+        <p>Todo mês você recebe os números, o antes vs. depois, o que a gente vai ajustar no mês seguinte e por que vamos ajustar.</p>
       </div>
     </div>
   </div>
@@ -612,62 +622,15 @@
 
 <section id="cases">
   <p class="section-tag">Cases reais</p>
-  <h2 class="section-title">Resultados de gestão real,<br>com números para mostrar.</h2>
-  <p class="section-subtitle">Dois perfis com estratégia construída do zero, do planejamento até o tráfego pago, com relatório fechado todo mês.</p>
-  <div class="cases-grid">
-
-    <div class="case-card">
-      <div class="case-header">
-        <p class="case-nicho">Restaurante &middot; Comida Mineira &middot; Londrina/PR</p>
-        <h3 class="case-nome">O Tropeiro <span class="case-encerrado">Gestão encerrada</span></h3>
-        <p class="case-descricao">Self-service de almoço, tradição desde 2011</p>
-        <div class="case-duracao"><span class="case-duracao-dot"></span> 3 meses de gestão</div>
-        <a href="https://www.instagram.com/otropeirorest?igsh=MTdvbjR0NXdiYTNrMg%3D%3D&utm_source=qr" target="_blank" class="case-ig-link">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
-          @otropeirorest
-        </a>
-      </div>
-      <div class="case-body">
-        <div class="metrics-row">
-          <div class="metric-box">
-            <span class="metric-num">613</span>
-            <span class="metric-label">seguidores</span>
-            <span class="metric-crescimento">era 276</span>
-          </div>
-          <div class="metric-box">
-            <span class="metric-num">36,7 mil</span>
-            <span class="metric-label">visualizações no mês</span>
-            <span class="metric-crescimento">era 3.486</span>
-          </div>
-          <div class="metric-box">
-            <span class="metric-num">+227%</span>
-            <span class="metric-label">crescimento em interações</span>
-          </div>
-          <div class="metric-box">
-            <span class="metric-num">R$0,16</span>
-            <span class="metric-label">por visita ao perfil no tráfego pago</span>
-          </div>
-        </div>
-        <div class="case-insight">
-          Com <strong>R$131,76 investidos</strong> em duas campanhas de topo de funil, o perfil alcançou 37.330 contas novas e 57.171 impressões. A estratégia combinou reconhecimento de marca com Reels que chegaram a <strong>44,3% das visualizações totais</strong> e interações subindo de 172 para 563 em um único mês.
-        </div>
-        <div class="case-acoes">
-          <h4>O que foi feito</h4>
-          <ul class="acoes-list">
-            <li>Reestruturação do perfil</li><li>Bio e destaques</li><li>Bio site personalizado</li>
-            <li>Estratégia de conteúdo</li><li>Roteiros quinzenais</li>
-            <li>Produção e edição de Reels</li><li>Campanhas no Meta Ads</li><li>Relatório mensal</li>
-          </ul>
-        </div>
-      </div>
-    </div>
+  <h2 class="section-title">Alguns trabalhos<br>que eu fiz.</h2>
+  <p class="section-subtitle">Um açougue que eu cuido do Instagram aos anúncios, e uma loja de moda que ganhou um e-commerce do zero.</p>
 
     <div class="case-card">
       <div class="case-header">
         <p class="case-nicho">Açougue &middot; Carnes Premium &middot; Londrina/PR</p>
         <h3 class="case-nome">Agrocarnes</h3>
         <p class="case-descricao">Cortes especiais para apreciadores de carne</p>
-        <div class="case-duracao"><span class="case-duracao-dot"></span> 7 meses de gestão · em andamento</div>
+        <div class="case-duracao"><span class="case-duracao-dot"></span> 10 meses de gestão · em andamento</div>
         <a href="https://www.instagram.com/agrocarnes.londrina?igsh=MWlxZ2JrdDR3NDd6OQ%3D%3D&utm_source=qr" target="_blank" class="case-ig-link">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
           @agrocarnes.londrina
@@ -676,7 +639,7 @@
       <div class="case-body">
         <div class="metrics-row">
           <div class="metric-box">
-            <span class="metric-num">5.522</span>
+            <span class="metric-num">6.062</span>
             <span class="metric-label">seguidores</span>
             <span class="metric-crescimento">era 4.848</span>
           </div>
@@ -685,8 +648,8 @@
             <span class="metric-label">contas alcançadas no 1º mês</span>
           </div>
           <div class="metric-box">
-            <span class="metric-num">50,2 mil</span>
-            <span class="metric-label">visualizações no melhor mês</span>
+            <span class="metric-num">78,8 mil</span>
+            <span class="metric-label">visualizações nos últimos 30 dias</span>
           </div>
           <div class="metric-box">
             <span class="metric-num">78%</span>
@@ -698,7 +661,7 @@
           </div>
         </div>
         <div class="case-insight">
-          O perfil chegou com queda de seguidores. Após reestruturação completa de bio, destaques, bio site e cadência de publicação, as contas alcançadas saltaram de <strong>939 para mais de 4.000 já no primeiro mês</strong>, crescimento de 352,8%. De fevereiro a agora, o Agrocarnes foi de <strong>4.848 para 5.522 seguidores</strong>, e fechou o melhor mês do projeto em junho, com <strong>50,2 mil visualizações</strong> e mais da metade do alcance vindo de fora da base de seguidores. Hoje, no 7º mês de gestão, o bio site tem <strong>CTR de 78%</strong> e o menor custo por conversa no tráfego pago já registrado foi de <strong>R$0,91</strong>.
+          Quando o perfil chegou pra mim, estava perdendo seguidores. A gente arrumou bio, destaques, bio site e a frequência dos posts, e as contas alcançadas foram de <strong>939 para mais de 4.000 já no primeiro mês</strong>. Hoje, no 10º mês juntos, o Agrocarnes já foi de <strong>4.848 para 6.062 seguidores</strong> e teve <strong>78,8 mil visualizações nos últimos 30 dias</strong>, sendo cerca de 59% de quem ainda nem seguia o perfil. E a campanha de encomendas de Natal, que tá rodando agora, já soma <strong>60 conversas a R$1,09</strong> cada.
         </div>
         <div class="case-acoes">
           <h4>O que foi feito</h4>
@@ -714,61 +677,10 @@
 
     <div class="case-card">
       <div class="case-header">
-        <p class="case-nicho">Moda Feminina &middot; Cambé/PR</p>
-        <h3 class="case-nome">Bellabellara <span class="case-encerrado">Gestão encerrada</span></h3>
-        <p class="case-descricao">"Aqui você se veste e se sente cuidada"</p>
-        <div class="case-duracao"><span class="case-duracao-dot"></span> 3 meses de gestão</div>
-        <a href="https://www.instagram.com/bellabellara.store" target="_blank" class="case-ig-link">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
-          @bellabellara.store
-        </a>
-      </div>
-      <div class="case-body">
-        <div class="metrics-row">
-          <div class="metric-box">
-            <span class="metric-num">2 → 11</span>
-            <span class="metric-label">seguidores líquidos por mês</span>
-          </div>
-          <div class="metric-box">
-            <span class="metric-num">317</span>
-            <span class="metric-label">interações no 1º mês de posts</span>
-            <span class="metric-crescimento">era 0</span>
-          </div>
-          <div class="metric-box">
-            <span class="metric-num">25,8%</span>
-            <span class="metric-label">do alcance veio de fora da base</span>
-            <span class="metric-crescimento">era 8,3%</span>
-          </div>
-          <div class="metric-box">
-            <span class="metric-num">1,9 mil</span>
-            <span class="metric-label">views no melhor vídeo, 6x o 2º colocado</span>
-          </div>
-          <div class="metric-box">
-            <span class="metric-num">14,4 mil</span>
-            <span class="metric-label">impressões no período</span>
-          </div>
-        </div>
-        <div class="case-insight">
-          O primeiro mês de contrato foi só diagnóstico e planejamento, sem nenhuma publicação no ar. Nos dois meses seguintes, já com conteúdo publicado, o perfil saiu de <strong>zero interações para 317</strong> no primeiro ciclo, e no segundo o alcance fora da base de seguidores saltou de <strong>8,3% para 25,8%</strong>, com os seguidores líquidos indo de 2 para 11. O vídeo com a dona da loja aparecendo teve <strong>1,9 mil visualizações, seis vezes mais que o segundo colocado</strong> — a prova mais clara de que aparecer na câmera é o maior gatilho de alcance que a conta tem. O contrato encerrou em 20/08/2026, bem no momento em que a curva começava a acelerar de verdade.
-        </div>
-        <div class="case-acoes">
-          <h4>O que foi feito</h4>
-          <ul class="acoes-list">
-            <li>Diagnóstico e planejamento</li><li>Bio e destaques</li>
-            <li>Estratégia de conteúdo</li><li>Roteiros</li>
-            <li>Produção e edição de Reels</li><li>Teste de tráfego pago</li>
-            <li>Relatório mensal</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-
-    <div class="case-card">
-      <div class="case-header">
         <p class="case-nicho">Moda Feminina &middot; Londrina/PR</p>
         <h3 class="case-nome">Manu Boutique</h3>
         <p class="case-descricao">Moda feminina com loja física e e-commerce próprio</p>
-        <div class="case-duracao"><span class="case-duracao-dot"></span> E-commerce entregue · apoio estratégico em andamento</div>
+        <div class="case-duracao"><span class="case-duracao-dot"></span> E-commerce entregue · apoio estratégico no site em andamento</div>
         <div class="case-links">
           <a href="https://www.instagram.com/manuboutique/" target="_blank" class="case-ig-link">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
@@ -784,17 +696,17 @@
         <div class="case-destaque">
           <p><strong>70 mil+ seguidores</strong> no Instagram quando o projeto começou.</p>
           <p><strong>E-commerce completo criado do zero</strong>, do planejamento à publicação, hoje disponível em <a href="https://www.manuboutique.com" target="_blank">manuboutique.com</a>.</p>
-          <p><strong>Apoio estratégico</strong> ao conteúdo do Instagram, contratado depois da entrega do e-commerce. Não é gestão total do perfil.</p>
+          <p><strong>Apoio estratégico</strong> voltado ao site, que reflete também no conteúdo do Instagram e no tráfego pago.</p>
         </div>
         <div class="case-insight">
-          A loja já tinha <strong>mais de 70 mil seguidores</strong> no Instagram quando comecei o projeto. Construí o <strong>e-commerce completo do zero</strong>, da estrutura ao lançamento, sem loja online prévia, hoje disponível em <a href="https://www.manuboutique.com" target="_blank">manuboutique.com</a>. Após a entrega, fui chamada para <strong>auxiliar na parte estratégica do conteúdo do perfil</strong>, ainda em andamento.
+          A Manu já tinha <strong>mais de 70 mil seguidores</strong> no Instagram quando eu cheguei, mas ainda não tinha loja online. Montei o <strong>e-commerce completo do zero</strong>, da estrutura até o lançamento, e ele já tá no ar em <a href="https://www.manuboutique.com" target="_blank">manuboutique.com</a>. Depois da entrega me chamaram pra <strong>apoiar a estratégia do site</strong>, e isso reflete também no conteúdo do Instagram e no tráfego pago.
         </div>
         <div class="case-acoes">
           <h4>O que foi feito</h4>
           <ul class="acoes-list">
             <li>Planejamento e estrutura do e-commerce</li><li>Organização de catálogo por nome e preço</li>
             <li>Copywriting de produto</li><li>Edição de fotos e vídeos das peças</li>
-            <li>Criação de e-book de lançamento de coleção</li><li>Apoio estratégico ao conteúdo do Instagram (início recente)</li>
+            <li>Criação de e-book de lançamento de coleção</li><li>Apoio estratégico ao site</li>
           </ul>
         </div>
       </div>
@@ -805,19 +717,18 @@
 
 <section id="portfolio">
   <p class="section-tag">Portfólio</p>
-  <h2 class="section-title">Criativo, produção<br>e resultados reais.</h2>
-  <p class="section-subtitle">Do roteiro à edição final, tudo produzido por mim no local do cliente: vídeos, criativos para feed e anúncios, e prints que comprovam o que está escrito nos cases.</p>
+  <h2 class="section-title">Meus vídeos<br>e artes.</h2>
+  <p class="section-subtitle">Vídeos e artes que eu fiz, do roteiro até a edição.</p>
 
   <div class="portfolio-tabs">
     <button class="ptab active" onclick="showTab('videos', this)">Vídeos e Reels</button>
     <button class="ptab" onclick="showTab('criativos', this)">Criativos</button>
-    <button class="ptab" onclick="showTab('prints', this)">Prints de resultado</button>
   </div>
 
   <!-- ABA VÍDEOS -->
   <div class="ptab-content active" id="tab-videos">
     <div class="portfolio-aviso">
-      <span class="aviso-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><polygon points="6,4 20,12 6,20"/></svg></span> Clique em qualquer vídeo para assistir em tela cheia
+      <span class="aviso-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><polygon points="6,4 20,12 6,20"/></svg></span> Clica no vídeo pra ver em tela cheia
     </div>
 
     <div class="portfolio-client-section">
@@ -825,12 +736,6 @@
       <div class="portfolio-video-grid">
         <div class="video-card" onclick="openVideo('video/v1agro.mp4')">
           <video src="video/v1agro.mp4" preload="metadata" muted playsinline></video>
-          <div class="video-card-overlay">
-            <div class="video-play-btn"><svg width="18" height="18" viewBox="0 0 24 24" fill="#7B4FBB"><polygon points="5,3 19,12 5,21"/></svg></div>
-          </div>
-        </div>
-        <div class="video-card" onclick="openVideo('video/v2agro.mp4')">
-          <video src="video/v2agro.mp4" preload="metadata" muted playsinline></video>
           <div class="video-card-overlay">
             <div class="video-play-btn"><svg width="18" height="18" viewBox="0 0 24 24" fill="#7B4FBB"><polygon points="5,3 19,12 5,21"/></svg></div>
           </div>
@@ -843,12 +748,6 @@
         </div>
         <div class="video-card" onclick="openVideo('video/v%20sorteio%20agro.MP4')">
           <video src="video/v%20sorteio%20agro.MP4" preload="metadata" muted playsinline></video>
-          <div class="video-card-overlay">
-            <div class="video-play-btn"><svg width="18" height="18" viewBox="0 0 24 24" fill="#7B4FBB"><polygon points="5,3 19,12 5,21"/></svg></div>
-          </div>
-        </div>
-        <div class="video-card" onclick="openVideo('video/video%20edit%20basic%20agro.MP4')">
-          <video src="video/video%20edit%20basic%20agro.MP4" preload="metadata" muted playsinline></video>
           <div class="video-card-overlay">
             <div class="video-play-btn"><svg width="18" height="18" viewBox="0 0 24 24" fill="#7B4FBB"><polygon points="5,3 19,12 5,21"/></svg></div>
           </div>
@@ -883,12 +782,6 @@
             <div class="video-play-btn"><svg width="18" height="18" viewBox="0 0 24 24" fill="#7B4FBB"><polygon points="5,3 19,12 5,21"/></svg></div>
           </div>
         </div>
-        <div class="video-card" onclick="openVideo('video/v2%20dia%20das%20maes%20campanha.MP4')">
-          <video src="video/v2%20dia%20das%20maes%20campanha.MP4" preload="metadata" muted playsinline></video>
-          <div class="video-card-overlay">
-            <div class="video-play-btn"><svg width="18" height="18" viewBox="0 0 24 24" fill="#7B4FBB"><polygon points="5,3 19,12 5,21"/></svg></div>
-          </div>
-        </div>
       </div>
     </div>
   </div>
@@ -896,7 +789,7 @@
   <!-- ABA CRIATIVOS -->
   <div class="ptab-content" id="tab-criativos">
     <div class="portfolio-aviso">
-      <span class="aviso-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M20 20l-5-5"/></svg></span> Clique em qualquer imagem para ampliar
+      <span class="aviso-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M20 20l-5-5"/></svg></span> Clica na imagem pra ver maior
     </div>
 
     <div class="portfolio-client-section">
@@ -910,12 +803,6 @@
         </div>
         <div class="portfolio-item" onclick="openLightbox('img/Kits churrasco agro.png', 'Kits Churrasco')">
           <img src="img/Kits churrasco agro.png" alt="Kits Churrasco Agrocarnes" loading="lazy">
-        </div>
-        <div class="portfolio-item" onclick="openLightbox('img/banner contra agro.png', 'Banner Contra Filé')">
-          <img src="img/banner contra agro.png" alt="Banner Contra Filé Agrocarnes" loading="lazy">
-        </div>
-        <div class="portfolio-item" onclick="openLightbox('img/post tabela preço agro.png', 'Tabela de Preços')">
-          <img src="img/post tabela preço agro.png" alt="Tabela de Preços Agrocarnes" loading="lazy">
         </div>
       </div>
     </div>
@@ -942,83 +829,43 @@
     </div>
   </div>
 
-  <!-- ABA PRINTS -->
-  <div class="ptab-content" id="tab-prints">
-    <div class="portfolio-aviso">
-      <span class="aviso-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M20 20l-5-5"/></svg></span> Clique em qualquer print para ampliar
-    </div>
-
-    <div class="portfolio-client-section">
-      <div class="portfolio-client-title">Agrocarnes</div>
-      <div class="prints-titulo">Resultados gerais &middot; em andamento</div>
-      <div class="prints-grid">
-        <div class="print-thumb"><img src="img/metrica visu atual agro.jpeg" alt="Alcance atual Agrocarnes" loading="lazy"></div>
-        <div class="print-thumb"><img src="img/perfil atual agro.jpeg" alt="Perfil atual Agrocarnes" loading="lazy"></div>
-        <div class="print-thumb"><img src="img/resultados campanhasagrocarnes.png" alt="Resultados de campanhas Agrocarnes" loading="lazy"></div>
-        <div class="print-thumb"><img src="img/bio site agro atual.png" alt="Bio site atual Agrocarnes" loading="lazy"></div>
-      </div>
-      <div class="prints-titulo">Início da gestão &middot; fevereiro/2026</div>
-      <div class="prints-grid">
-        <div class="print-thumb"><img src="img/visuagro.png" alt="Contas alcançadas Agrocarnes" loading="lazy"></div>
-        <div class="print-thumb"><img src="img/biositeagro.png" alt="Bio site CTR Agrocarnes" loading="lazy"></div>
-        <div class="print-thumb"><img src="img/campanhaagro.png" alt="Campanha assados Agrocarnes" loading="lazy"></div>
-        <div class="print-thumb"><img src="img/perfilagro.png" alt="Perfil antes e depois Agrocarnes" loading="lazy"></div>
-      </div>
-    </div>
-
-    <div class="portfolio-client-section">
-      <div class="portfolio-client-title">O Tropeiro &middot; gestão encerrada</div>
-      <div class="prints-titulo">Resultados &middot; março/2026</div>
-      <div class="prints-grid">
-        <div class="print-thumb"><img src="img/visutrop.png" alt="Visualizações O Tropeiro" loading="lazy"></div>
-        <div class="print-thumb"><img src="img/interacaotrop.png" alt="Interações O Tropeiro" loading="lazy"></div>
-        <div class="print-thumb"><img src="img/perfiltropseguidores.png" alt="Seguidores O Tropeiro" loading="lazy"></div>
-        <div class="print-thumb"><img src="img/campanhatrop.png" alt="Meta Ads O Tropeiro" loading="lazy"></div>
-      </div>
-      <div class="prints-titulo">Perfil hoje &middot; após encerramento</div>
-      <div class="prints-grid">
-        <div class="print-thumb"><img src="img/perfil atual trop.jpeg" alt="Perfil O Tropeiro hoje" loading="lazy"></div>
-      </div>
-      <p class="print-nota">Após o encerramento da gestão, o perfil parou de publicar. Os seguidores e o alcance não cresceram mais, o que evidencia o impacto direto da gestão ativa nos resultados.</p>
-    </div>
-
-    <div class="portfolio-client-section">
-      <div class="portfolio-client-title">Conexão Esportiva &middot; Campanha Dia das Mães</div>
-      <div class="prints-grid">
-        <div class="print-thumb"><img src="img/campanha maes conexao esportiva.png" alt="Resultado campanha Dia das Mães" loading="lazy"></div>
-      </div>
-    </div>
-  </div>
+  <p class="portfolio-drive">Quer ver mais coisas? <a href="https://drive.google.com/drive/folders/1r9wOaf1o4bgeKpNWa5b3wLE01VEt2qtj?usp=sharing" target="_blank" rel="noopener">Abrir a pasta no Drive &rarr;</a></p>
 </section>
 
 <section id="ia">
   <div class="ia-inner">
     <div>
       <p class="section-tag">Diferencial</p>
-      <h2 class="section-title">Uso IA pra acelerar.<br>A estratégia continua sendo minha.</h2>
-      <p class="ia-desc">O conteúdo é produzido por mim, no local do cliente: vídeos, fotos e criativos gravados e editados do zero. A inteligência artificial entra como apoio nestes pontos:</p>
-      <p class="ia-desc2">Esse é um processo que estou documentando e vou compartilhar no meu Instagram.</p>
+      <h2 class="section-title">Também uso IA<br>no meu trabalho.</h2>
+      <p class="ia-desc">Vídeo, foto e arte são gravados e editados por mim, lá no seu negócio. A inteligência artificial entra pra ajudar nisso aqui:</p>
     </div>
     <div class="ia-cards">
       <div class="ia-item">
         <span class="ia-num">01</span>
         <div>
           <h3>Agentes de IA</h3>
-          <p>Criação de agentes para automatizar atendimento inicial, qualificação de leads, vendas e agendamentos. O cliente é atendido na hora, sem depender de resposta manual.</p>
+          <p>Pra fazer o primeiro atendimento, entender quem tá interessado, vender e agendar. Assim o cliente é respondido na hora, sem ficar esperando alguém pegar o celular.</p>
         </div>
       </div>
       <div class="ia-item">
         <span class="ia-num">02</span>
         <div>
           <h3>Páginas de front</h3>
-          <p>Bio sites e landing pages funcionais criados com apoio de IA e integrados à estratégia do cliente.</p>
+          <p>Bio sites e landing pages feitos com ajuda da IA, que combinam com a sua estratégia.</p>
         </div>
       </div>
       <div class="ia-item">
         <span class="ia-num">03</span>
         <div>
           <h3>Automação de processos</h3>
-          <p>Ferramentas que automatizam tarefas repetitivas, deixando mais espaço para estratégia.</p>
+          <p>As tarefas repetidas passam a rodar sozinhas, e sobra mais tempo pra criar.</p>
+        </div>
+      </div>
+      <div class="ia-item">
+        <span class="ia-num">04</span>
+        <div>
+          <h3>Painéis próprios</h3>
+          <p>Criei painéis pra mim, um pra acompanhar, aprovar e agendar conteúdo e outro pra prospecção de clientes.</p>
         </div>
       </div>
     </div>
@@ -1027,36 +874,24 @@
 
 <section id="sobre">
   <div class="sobre-text">
-    <p class="section-tag">Quem faz isso</p>
+    <p class="section-tag">Sobre mim</p>
     <h2 class="section-title">Maria Eduarda<br>de Melo Piza</h2>
-    <p>Sou gestora de marketing com foco em negócios locais em Londrina. Cuido da estratégia, da produção, do anúncio e da análise dos resultados.</p>
-    <p>Marketing bom entende o negócio antes de criar qualquer post. Por isso cada cliente começa com um planejamento estratégico, antes de qualquer câmera ligar.</p>
-    <p>Uso <strong>inteligência artificial</strong> no processo, e é isso que estou documentando pra compartilhar no meu Instagram.</p>
-    <p class="sobre-skills">Gestão de Instagram &middot; Meta Ads &middot; Edição de vídeo &middot; Fotografia &middot; Criativos &middot; Planejamento estratégico &middot; IA aplicada &middot; Análise de métricas</p>
-  </div>
-  <div class="sobre-visual">
-    <p class="sobre-card-title">Como funciona a gestão</p>
-    <ul class="linha-do-tempo">
-      <li><div class="lt-num">01</div><div class="lt-text"><strong>Diagnóstico</strong><span>Análise do perfil atual, do público e do posicionamento do negócio.</span></div></li>
-      <li><div class="lt-num">02</div><div class="lt-text"><strong>Planejamento estratégico</strong><span>Estratégia de conteúdo, calendário editorial e definição de formatos.</span></div></li>
-      <li><div class="lt-num">03</div><div class="lt-text"><strong>Cronograma quinzenal</strong><span>Roteiros estratégicos entregues ao cliente para aprovação antes da produção.</span></div></li>
-      <li><div class="lt-num">04</div><div class="lt-text"><strong>Produção e publicação</strong><span>Gravação, edição, criativos, legenda e postagem no horário certo.</span></div></li>
-      <li><div class="lt-num">05</div><div class="lt-text"><strong>Tráfego pago</strong><span>Campanhas no Meta Ads com criativo próprio e segmentação estratégica.</span></div></li>
-      <li><div class="lt-num">06</div><div class="lt-text"><strong>Relatório mensal</strong><span>Métricas, comparativo antes e depois e próximos passos documentados.</span></div></li>
-    </ul>
+    <p>Oi! Tenho 21 anos, moro em Londrina e estudo marketing desde os 16. Como comecei muito nova, fui crescendo e descobrindo as possibilidades da área, fazendo cursos de marketing digital, tráfego pago, Canva e edição, e colocando tudo em prática com cliente de verdade.</p>
+    <p>Já trabalhei com loja de roupa, restaurante e açougue. Em cada um o público e o jeito de falar mudam, então antes de criar eu procuro entender como é o dia a dia do lugar e quem compra ali.</p>
+    <p>Meu ramo é criatividade e tecnologia: gosto de ter a ideia, gravar, editar e acompanhar os números, e hoje estudo <strong>Engenharia de Software</strong> na Unifil pra criar sistemas que ajudam nas etapas repetitivas e na organização dos negócios.</p>
   </div>
 </section>
 
 <section id="contato">
   <p class="section-tag">Vamos conversar</p>
-  <h2 class="section-title">Seu Instagram merece<br>mais do que postar por postar.</h2>
-  <p class="section-subtitle">Me conta sobre o seu negócio. A primeira conversa é sem compromisso.</p>
-  <a href="https://wa.me/message/5KPVP56WCB5ZC1" class="cta-btn" target="_blank">
-    Falar pelo WhatsApp &rarr;
+  <h2 class="section-title">Vamos conversar sobre<br>o seu Instagram?</h2>
+  <p class="section-subtitle">Me conta do seu negócio, a primeira conversa é sem compromisso.</p>
+  <a href="https://wa.me/5543988711344?text=Oi%2C%20Madu!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar." class="cta-btn" target="_blank">
+    Chamar no WhatsApp &rarr;
   </a>
   <p class="cta-note">
     (43) 98871-1344 &nbsp;&middot;&nbsp;
-    <a href="https://www.instagram.com/madu.piza?igsh=YzZpa2d4NnMwcXU3&utm_source=qr" target="_blank">@madu.piza</a>
+    <a href="https://www.instagram.com/madu.piza?igsh=YzZpa2d4NnMwcXU3&utm_source=qr" target="_blank">@madu.piza</a> &nbsp;&middot;&nbsp; <a href="https://www.linkedin.com/in/maria-eduarda-melo-piza-45ba95203" target="_blank" rel="noopener" style="color:inherit">LinkedIn</a>
   </p>
 </section>
 
